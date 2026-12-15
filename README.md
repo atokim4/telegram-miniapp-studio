@@ -53,6 +53,8 @@ If you want a production Python (`aiogram 3`) Telegram bot, Telegram Mini App wi
 - PeoplePerHour (fixed-scope offer): https://www.peopleperhour.com/hourlie/x/1139045
 - Upwork: https://www.upwork.com/freelancers/~01863728f2ee7efc87
 
+Prefer starting from a ready Python (`aiogram 3`) codebase? Check out my self-serve templates on Gumroad: [Telegram Shop Bot with Admin Panel ($24)](https://sunnatulladev.gumroad.com/l/telegram-shop-bot-python) and [AI Telegram Bot with OpenAI, Claude & Telegram Stars Plans ($24)](https://sunnatulladev.gumroad.com/l/telegram-ai-assistant-bot).
+
 ## License
 
 MIT
